@@ -2,7 +2,7 @@
 
 I'm an engineering student at SIT, Tumkur. I build web apps and tools that try to make something easier to use. I also paint.
 
-**[Portfolio](https://tanishrajh.vercel.app)** · **[LinkedIn](https://linkedin.com/in/tanishrajh)** · **[Email](mailto:tanishrajh@gmail.com)**
+**[Portfolio](https://tanishrajh.vercel.app)** · **[LinkedIn](https://linkedin.com/in/tanishrajh)**
 
 ## What I do
 
@@ -12,9 +12,7 @@ I'm an engineering student at SIT, Tumkur. I build web apps and tools that try t
 
 ## Awards
 
-- **1st place:** Orbit Agentic AI Hackathon, DevCon Online Hackathon, Epilogue Project Expo
-- **Best Idea:** Hack-Z
-- **3rd place:** Smart India Hackathon, internal round
+Won five awards at hackathons and project expos.
 
 ## Tools
 
