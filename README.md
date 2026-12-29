@@ -1,6 +1,6 @@
-<a href="https://tanishrajh.vercel.app"><img src="./board.svg" width="100%" alt="Tanishraj H, engineering student in Bangalore. I build for the web, like tools that just work, learn by shipping, and when not doing that, paint."></a>
+<a href="https://tanishrajh.vercel.app"><img src="./name.svg" width="100%" alt="Tanishraj H"></a>
 
-I'm an engineering student at SIT, Tumkur. I build web apps and tools that try to make something easier to use. I also paint.
+I'm an engineering student at SIT, Tumkur.
 
 **[Portfolio](https://tanishrajh.vercel.app)** · **[LinkedIn](https://linkedin.com/in/tanishrajh)**
 
