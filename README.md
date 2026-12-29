@@ -1,8 +1,8 @@
-<a href="https://tanishrajh.vercel.app"><img src="./banner.svg" width="100%" alt="Tanishraj H"></a>
+<img src="./banner.svg" width="100%" alt="Tanishraj H">
 
 I'm an engineering student at SIT, Tumkur.
 
-**[Portfolio](https://tanishrajh.vercel.app)** · **[LinkedIn](https://linkedin.com/in/tanishrajh)**
+**[LinkedIn](https://linkedin.com/in/tanishrajh)**
 
 ## What I do
 
